@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Library · Your Digital Library</title>
+  <meta name="description" content="My Library is a digital library of classic books you can read for free, even offline, with a discussion room for readers and scholars.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <div class="intro" aria-hidden="true">
+    <div class="intro-logo">
+      <span class="mark">M</span>
+      <span class="intro-name">My Library</span>
+      <span class="intro-line"></span>
+    </div>
+  </div>
+
+  
+  <header class="site-header">
+    <a href="#home" class="logo"><span class="mark">M</span>My<span>Library</span></a>
+
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#books">Books</a>
+      <a href="#discussion">Discussion</a>
+      <a href="#university">University</a>
+      <a href="#upload">Upload</a>
+      <a href="#about">About us</a>
+    </nav>
+
+    <a href="#books" class="btn btn-small">Start reading</a>
+  </header>
+
+  <main>
+
+    <div class="page" id="home">
+
+      <!-- Part 1: Hero -->
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-shade"></div>
+        <div class="light-sweep"></div>
+
+        <!-- floating dust in the lamp light -->
+        <div class="dust">
+          <span style="--x:8%;  --d:14s; --s:3px; --delay:0s"></span>
+          <span style="--x:18%; --d:18s; --s:2px; --delay:3s"></span>
+          <span style="--x:27%; --d:12s; --s:4px; --delay:6s"></span>
+          <span style="--x:36%; --d:20s; --s:2px; --delay:1s"></span>
+          <span style="--x:45%; --d:16s; --s:3px; --delay:8s"></span>
+          <span style="--x:54%; --d:22s; --s:2px; --delay:4s"></span>
+          <span style="--x:63%; --d:13s; --s:4px; --delay:9s"></span>
+          <span style="--x:72%; --d:19s; --s:3px; --delay:2s"></span>
+          <span style="--x:81%; --d:15s; --s:2px; --delay:7s"></span>
+          <span style="--x:90%; --d:21s; --s:3px; --delay:5s"></span>
+          <span style="--x:12%; --d:17s; --s:2px; --delay:10s"></span>
+          <span style="--x:68%; --d:23s; --s:3px; --delay:11s"></span>
+        </div>
+
+        <div class="hero-content">
+          <span class="eyebrow">A digital library for readers &amp; scholars</span>
+          <h1>
+            <span class="w" style="--i:0">Every</span>
+            <span class="w" style="--i:1">book</span>
+            <span class="w" style="--i:2">you</span>
+            <span class="w" style="--i:3">love,</span><br>
+            <em><span class="w" style="--i:4">one</span>
+            <span class="w" style="--i:5">library</span>
+            <span class="w" style="--i:6">away.</span></em>
+          </h1>
+          <p class="lead">Read timeless classics for free, even without internet. Discuss ideas with readers and scholars, and share your own work with the world.</p>
+
+          <div class="hero-buttons">
+            <a href="#books" class="btn">Explore the books</a>
+            <a href="#discussion" class="btn btn-ghost">Join the discussion</a>
+          </div>
+
+          <div class="hero-stats">
+            <div><strong>24</strong><span>Classic books</span></div>
+            <div><strong>4</strong><span>Collections</span></div>
+            <div><strong>100%</strong><span>Free to download</span></div>
+          </div>
+        </div>
+
+        <a href="#home-more" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+      </section>
+
+      
+      <section class="split" id="home-more">
+        <div class="split-image reveal">
+          <img src="images/reading-room.png" alt="A cozy reading room at night with an open book, a lamp and a window full of stars">
+          <div class="floating-card">
+            <strong>Download &amp; keep</strong>
+            <span>Every book is yours to save and read anytime</span>
+          </div>
+        </div>
+
+        <div class="split-text reveal">
+          <span class="eyebrow">Your reading room</span>
+          <h2>Open all night.<br>No internet needed.</h2>
+          <p>Every book in My Library is stored right inside the website folder. Open a book on the train, in a classroom or at midnight with no connection, and it simply works.</p>
+
+          <ul class="checklist">
+            <li><span>✓</span> Download every book and read it like you are holding it</li>
+            <li><span>✓</span> Fiction, science, history and technology</li>
+            <li><span>✓</span> A discussion room for readers and scholars</li>
+            <li><span>✓</span> Tools for universities and students</li>
+          </ul>
+
+          <a href="#categories" class="btn">Browse categories</a>
+        </div>
+      </section>
+
+      
+      <section class="featured">
+        <div class="section-head reveal">
+          <span class="eyebrow">Librarian's picks</span>
+          <h2>Featured this week</h2>
+        </div>
+        <div class="featured-grid">
+          <a class="book-card fiction" href="books/the-time-machine.html" style="--i:0">
+            <div class="cover-box"><img class="cover" src="images/covers/the-time-machine.png" alt="The Time Machine cover"></div>
+            <h3>The Time Machine</h3>
+            <p class="author">H. G. Wells</p>
+            <div class="meta"><span class="tag">Fiction</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card science" href="books/origin-of-species.html" style="--i:1">
+            <div class="cover-box"><img class="cover" src="images/covers/origin-of-species.png" alt="On the Origin of Species cover"></div>
+            <h3>On the Origin of Species</h3>
+            <p class="author">Charles Darwin</p>
+            <div class="meta"><span class="tag">Science</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card history" href="books/the-prince.html" style="--i:2">
+            <div class="cover-box"><img class="cover" src="images/covers/the-prince.png" alt="The Prince cover"></div>
+            <h3>The Prince</h3>
+            <p class="author">Niccolò Machiavelli</p>
+            <div class="meta"><span class="tag">History</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card tech" href="books/tesla-experiments.html" style="--i:3">
+            <div class="cover-box"><img class="cover" src="images/covers/tesla-experiments.png" alt="Experiments with Alternate Currents cover"></div>
+            <h3>Experiments with Alternate Currents</h3>
+            <p class="author">Nikola Tesla</p>
+            <div class="meta"><span class="tag">Technology</span><span class="badge">Read now</span></div>
+          </a>
+        </div>
+      </section>
+
+      
+      <section class="quote reveal">
+        <blockquote>“I have always imagined that Paradise will be a kind of library.”</blockquote>
+        <p>Jorge Luis Borges</p>
+      </section>
+    </div>
+
+    <section class="page categories" id="categories">
+      <div class="page-head">
+        <span class="eyebrow">Browse</span>
+        <h2>Explore by category</h2>
+        <p>Tap a collection to open its books.</p>
+      </div>
+
+      <div class="cat-grid">
+        <a href="#fiction" class="cat-card c-fiction" style="--i:0">
+          <div class="cat-icon">📖</div>
+          <h3>Fiction</h3>
+          <p>Love stories, adventures and journeys through time.</p>
+          <span class="cat-count">6 books →</span>
+        </a>
+
+        <a href="#science" class="cat-card c-science" style="--i:1">
+          <div class="cat-icon">🔬</div>
+          <h3>Science</h3>
+          <p>Darwin, Einstein, Newton and the minds that changed everything.</p>
+          <span class="cat-count">6 books →</span>
+        </a>
+
+        <a href="#history" class="cat-card c-history" style="--i:2">
+          <div class="cat-icon">🏛️</div>
+          <h3>History</h3>
+          <p>Empires, wars and leaders from ancient Greece to Rome.</p>
+          <span class="cat-count">6 books →</span>
+        </a>
+
+        <a href="#tech" class="cat-card c-tech" style="--i:3">
+          <div class="cat-icon">💻</div>
+          <h3>Technology</h3>
+          <p>Steam, electricity, flight and the birth of invention.</p>
+          <span class="cat-count">6 books →</span>
+        </a>
+      </div>
+    </section>
+
+    
+    <section class="page books" id="books">
+
+      <!-- invisible markers used by the filter -->
+      <span class="marker" id="fiction"></span>
+      <span class="marker" id="science"></span>
+      <span class="marker" id="history"></span>
+      <span class="marker" id="tech"></span>
+
+      <div class="page-head">
+        <span class="eyebrow">The collection</span>
+        <h2>Our books</h2>
+        <p>Tap any cover to open the book, then download it and keep it forever.</p>
+      </div>
+
+      <div class="filters">
+        <a href="#books">All</a>
+        <a href="#fiction">📖 Fiction</a>
+        <a href="#science">🔬 Science</a>
+        <a href="#history">🏛️ History</a>
+        <a href="#tech">💻 Technology</a>
+      </div>
+
+      <div class="book-grid">
+
+    
+
+          <a class="book-card fiction" href="books/pride-and-prejudice.html" style="--i:0">
+            <div class="cover-box"><img class="cover" src="images/covers/pride-and-prejudice.png" alt="Pride and Prejudice cover"></div>
+            <h3>Pride and Prejudice</h3>
+            <p class="author">Jane Austen</p>
+            <div class="meta"><span class="tag">Fiction</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card fiction" href="books/the-great-gatsby.html" style="--i:1">
+            <div class="cover-box"><img class="cover" src="images/covers/the-great-gatsby.png" alt="The Great Gatsby cover"></div>
+            <h3>The Great Gatsby</h3>
+            <p class="author">F. Scott Fitzgerald</p>
+            <div class="meta"><span class="tag">Fiction</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card fiction" href="books/frankenstein.html" style="--i:2">
+            <div class="cover-box"><img class="cover" src="images/covers/frankenstein.png" alt="Frankenstein cover"></div>
+            <h3>Frankenstein</h3>
+            <p class="author">Mary Shelley</p>
+            <div class="meta"><span class="tag">Fiction</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card fiction" href="books/the-time-machine.html" style="--i:3">
+            <div class="cover-box"><img class="cover" src="images/covers/the-time-machine.png" alt="The Time Machine cover"></div>
+            <h3>The Time Machine</h3>
+            <p class="author">H. G. Wells</p>
+            <div class="meta"><span class="tag">Fiction</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card fiction" href="books/the-war-of-the-worlds.html" style="--i:4">
+            <div class="cover-box"><img class="cover" src="images/covers/the-war-of-the-worlds.png" alt="The War of the Worlds cover"></div>
+            <h3>The War of the Worlds</h3>
+            <p class="author">H. G. Wells</p>
+            <div class="meta"><span class="tag">Fiction</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card fiction" href="books/treasure-island.html" style="--i:5">
+            <div class="cover-box"><img class="cover" src="images/covers/treasure-island.png" alt="Treasure Island cover"></div>
+            <h3>Treasure Island</h3>
+            <p class="author">Robert Louis Stevenson</p>
+            <div class="meta"><span class="tag">Fiction</span><span class="badge">Read now</span></div>
+          </a>
+
+
+    
+
+          <a class="book-card science" href="books/origin-of-species.html" style="--i:0">
+            <div class="cover-box"><img class="cover" src="images/covers/origin-of-species.png" alt="On the Origin of Species cover"></div>
+            <h3>On the Origin of Species</h3>
+            <p class="author">Charles Darwin</p>
+            <div class="meta"><span class="tag">Science</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card science" href="books/relativity.html" style="--i:1">
+            <div class="cover-box"><img class="cover" src="images/covers/relativity.png" alt="Relativity cover"></div>
+            <h3>Relativity</h3>
+            <p class="author">Albert Einstein</p>
+            <div class="meta"><span class="tag">Science</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card science" href="books/voyage-of-the-beagle.html" style="--i:2">
+            <div class="cover-box"><img class="cover" src="images/covers/voyage-of-the-beagle.png" alt="The Voyage of the Beagle cover"></div>
+            <h3>The Voyage of the Beagle</h3>
+            <p class="author">Charles Darwin</p>
+            <div class="meta"><span class="tag">Science</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card science" href="books/chemical-history-of-a-candle.html" style="--i:3">
+            <div class="cover-box"><img class="cover" src="images/covers/chemical-history-of-a-candle.png" alt="The Chemical History of a Candle cover"></div>
+            <h3>The Chemical History of a Candle</h3>
+            <p class="author">Michael Faraday</p>
+            <div class="meta"><span class="tag">Science</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card science" href="books/opticks.html" style="--i:4">
+            <div class="cover-box"><img class="cover" src="images/covers/opticks.png" alt="Opticks cover"></div>
+            <h3>Opticks</h3>
+            <p class="author">Isaac Newton</p>
+            <div class="meta"><span class="tag">Science</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card science" href="books/micrographia.html" style="--i:5">
+            <div class="cover-box"><img class="cover" src="images/covers/micrographia.png" alt="Micrographia cover"></div>
+            <h3>Micrographia</h3>
+            <p class="author">Robert Hooke</p>
+            <div class="meta"><span class="tag">Science</span><span class="badge">Read now</span></div>
+          </a>
+
+
+    
+
+          <a class="book-card history" href="books/herodotus.html" style="--i:0">
+            <div class="cover-box"><img class="cover" src="images/covers/herodotus.png" alt="The History of Herodotus cover"></div>
+            <h3>The History of Herodotus</h3>
+            <p class="author">Herodotus</p>
+            <div class="meta"><span class="tag">History</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card history" href="books/peloponnesian-war.html" style="--i:1">
+            <div class="cover-box"><img class="cover" src="images/covers/peloponnesian-war.png" alt="The Peloponnesian War cover"></div>
+            <h3>The Peloponnesian War</h3>
+            <p class="author">Thucydides</p>
+            <div class="meta"><span class="tag">History</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card history" href="books/the-prince.html" style="--i:2">
+            <div class="cover-box"><img class="cover" src="images/covers/the-prince.png" alt="The Prince cover"></div>
+            <h3>The Prince</h3>
+            <p class="author">Niccolò Machiavelli</p>
+            <div class="meta"><span class="tag">History</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card history" href="books/the-art-of-war.html" style="--i:3">
+            <div class="cover-box"><img class="cover" src="images/covers/the-art-of-war.png" alt="The Art of War cover"></div>
+            <h3>The Art of War</h3>
+            <p class="author">Sun Tzu</p>
+            <div class="meta"><span class="tag">History</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card history" href="books/decline-and-fall-of-rome.html" style="--i:4">
+            <div class="cover-box"><img class="cover" src="images/covers/decline-and-fall-of-rome.png" alt="Decline and Fall of the Roman Empire cover"></div>
+            <h3>Decline and Fall of the Roman Empire</h3>
+            <p class="author">Edward Gibbon</p>
+            <div class="meta"><span class="tag">History</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card history" href="books/plutarchs-lives.html" style="--i:5">
+            <div class="cover-box"><img class="cover" src="images/covers/plutarchs-lives.png" alt="Plutarch's Lives cover"></div>
+            <h3>Plutarch's Lives</h3>
+            <p class="author">Plutarch</p>
+            <div class="meta"><span class="tag">History</span><span class="badge">Read now</span></div>
+          </a>
+
+
+    
+
+          <a class="book-card tech" href="books/progress-of-invention.html" style="--i:0">
+            <div class="cover-box"><img class="cover" src="images/covers/progress-of-invention.png" alt="The Progress of Invention cover"></div>
+            <h3>The Progress of Invention</h3>
+            <p class="author">Edward W. Byrn</p>
+            <div class="meta"><span class="tag">Technology</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card tech" href="books/how-it-works.html" style="--i:1">
+            <div class="cover-box"><img class="cover" src="images/covers/how-it-works.png" alt="How it Works cover"></div>
+            <h3>How it Works</h3>
+            <p class="author">Archibald Williams</p>
+            <div class="meta"><span class="tag">Technology</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card tech" href="books/steam-engine.html" style="--i:2">
+            <div class="cover-box"><img class="cover" src="images/covers/steam-engine.png" alt="A History of the Steam-Engine cover"></div>
+            <h3>A History of the Steam-Engine</h3>
+            <p class="author">Robert H. Thurston</p>
+            <div class="meta"><span class="tag">Technology</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card tech" href="books/edison.html" style="--i:3">
+            <div class="cover-box"><img class="cover" src="images/covers/edison.png" alt="Edison: His Life and Inventions cover"></div>
+            <h3>Edison: His Life and Inventions</h3>
+            <p class="author">Frank L. Dyer &amp; T. C. Martin</p>
+            <div class="meta"><span class="tag">Technology</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card tech" href="books/early-history-of-the-airplane.html" style="--i:4">
+            <div class="cover-box"><img class="cover" src="images/covers/early-history-of-the-airplane.png" alt="The Early History of the Airplane cover"></div>
+            <h3>The Early History of the Airplane</h3>
+            <p class="author">Orville &amp; Wilbur Wright</p>
+            <div class="meta"><span class="tag">Technology</span><span class="badge">Read now</span></div>
+          </a>
+
+          <a class="book-card tech" href="books/tesla-experiments.html" style="--i:5">
+            <div class="cover-box"><img class="cover" src="images/covers/tesla-experiments.png" alt="Experiments with Alternate Currents cover"></div>
+            <h3>Experiments with Alternate Currents</h3>
+            <p class="author">Nikola Tesla</p>
+            <div class="meta"><span class="tag">Technology</span><span class="badge">Read now</span></div>
+          </a>
+      </div>
+    </section>
+
+    
+    <section class="page discussion" id="discussion">
+      <div class="page-head">
+        <span class="eyebrow">Discussion room</span>
+        <h2>Where readers and scholars meet</h2>
+        <p>Ask questions, share ideas and debate the books you love.</p>
+      </div>
+
+      <div class="rooms">
+        <div class="room" style="--i:0"><span>☕</span><div><strong>Readers' Lounge</strong><small>Casual talk about stories</small></div></div>
+        <div class="room" style="--i:1"><span>🎓</span><div><strong>Scholars' Circle</strong><small>Research and deep analysis</small></div></div>
+        <div class="room" style="--i:2"><span>📚</span><div><strong>Book Club</strong><small>One book every month</small></div></div>
+      </div>
+
+      <div class="discuss-layout">
+        <div class="threads">
+          <article class="thread" style="--i:0">
+            <div class="avatar a1">MQ</div>
+            <div class="thread-body">
+              <div class="thread-top"><strong>Mustafe Qaasim Mohamed</strong><span class="pill">Scholars' Circle</span><time>2 hours ago</time></div>
+              <h3>Was Darwin's idea of natural selection accepted quickly?</h3>
+              <p>While reading <em>On the Origin of Species</em> I noticed how carefully Darwin answers his critics. How did scientists react in 1859?</p>
+              <div class="thread-foot"><span>💬 18 replies</span><span>👁 240 views</span><span class="tag-s">#Science</span></div>
+            </div>
+          </article>
+
+          <article class="thread" style="--i:1">
+            <div class="avatar a2">FK</div>
+            <div class="thread-body">
+              <div class="thread-top"><strong>Farhan Khadar Osman</strong><span class="pill">Book Club</span><time>5 hours ago</time></div>
+              <h3>This month's book: The Time Machine. First impressions?</h3>
+              <p>The Eloi and the Morlocks feel like a warning about society. Do you think Wells was talking about his own time or ours?</p>
+              <div class="thread-foot"><span>💬 32 replies</span><span>👁 410 views</span><span class="tag-s">#Fiction</span></div>
+            </div>
+          </article>
+
+          <article class="thread" style="--i:2">
+            <div class="avatar a3">NM</div>
+            <div class="thread-body">
+              <div class="thread-top"><strong>Nouradin Mohamed Osman</strong><span class="pill">Scholars' Circle</span><time>Yesterday</time></div>
+              <h3>The Prince vs The Art of War: which is better for leaders?</h3>
+              <p>Both books are about power and strategy, but they see people very differently. I would love to hear arguments from both sides.</p>
+              <div class="thread-foot"><span>💬 27 replies</span><span>👁 365 views</span><span class="tag-s">#History</span></div>
+            </div>
+          </article>
+
+          <article class="thread" style="--i:3">
+            <div class="avatar a4">SM</div>
+            <div class="thread-body">
+              <div class="thread-top"><strong>Sakariye Mohamed Alli</strong><span class="pill">Readers' Lounge</span><time>2 days ago</time></div>
+              <h3>Tesla's lectures are surprisingly easy to follow</h3>
+              <p>I expected his experiments book to be too technical, but his explanations are clear. Has anyone tried to rebuild one of his demonstrations?</p>
+              <div class="thread-foot"><span>💬 11 replies</span><span>👁 190 views</span><span class="tag-s">#Technology</span></div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="discuss-side">
+          <form class="card form-card" action="#discussion">
+            <h3>Start a discussion</h3>
+            <label>Title<input type="text" placeholder="What do you want to talk about?" required></label>
+            <label>Room
+              <select>
+                <option>Readers' Lounge</option>
+                <option>Scholars' Circle</option>
+                <option>Book Club</option>
+              </select>
+            </label>
+            <label>Message<textarea rows="4" placeholder="Share your thoughts..."></textarea></label>
+            <button type="submit" class="btn btn-full">Post discussion</button>
+          </form>
+
+          <div class="card">
+            <h3>Community rules</h3>
+            <ul class="rules">
+              <li>Be respectful to every reader.</li>
+              <li>Cite the book and page when you quote.</li>
+              <li>No spoilers without a warning.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    
+    <section class="page university" id="university">
+      <div class="banner campus-banner">
+        <div class="banner-text">
+          <span class="eyebrow">For universities</span>
+          <h2>A library for every campus</h2>
+          <p>Give your students and lecturers free access to classic texts, reading lists and research tools.</p>
+          <a href="#upload" class="btn">Share your research</a>
+        </div>
+      </div>
+
+      <div class="uni-features">
+        <div class="feature" style="--i:0"><div class="f-icon">📑</div><h3>Research papers</h3><p>Lecturers and students can upload papers for others to read and cite.</p></div>
+        <div class="feature" style="--i:1"><div class="f-icon">🗂️</div><h3>Course reading lists</h3><p>Group books by course so every student finds the right reading quickly.</p></div>
+        <div class="feature" style="--i:2"><div class="f-icon">✍️</div><h3>Citation help</h3><p>Every book shows its author, title and source, ready for APA or MLA.</p></div>
+        <div class="feature" style="--i:3"><div class="f-icon">👥</div><h3>Study groups</h3><p>Use the Scholars' Circle to discuss texts with classmates and teachers.</p></div>
+      </div>
+
+      <div class="faculties">
+        <h3>Faculties we support</h3>
+        <div class="chips">
+          <span>Medicine</span><span>Engineering</span><span>Computer Science</span><span>Law</span>
+          <span>Business</span><span>Education</span><span>Literature</span><span>Social Sciences</span>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step" style="--i:0"><span>1</span><h4>Register your university</h4><p>Contact our team with your faculty details.</p></div>
+        <div class="step" style="--i:1"><span>2</span><h4>Invite students</h4><p>Students join with their student ID number.</p></div>
+        <div class="step" style="--i:2"><span>3</span><h4>Read and share</h4><p>Build reading lists and upload research together.</p></div>
+      </div>
+    </section>
+
+    
+    <section class="page upload" id="upload">
+      <div class="page-head">
+        <span class="eyebrow">Share your work</span>
+        <h2>Upload a book or paper</h2>
+        <p>Share your research, thesis or a public-domain book with readers everywhere.</p>
+      </div>
+
+      <div class="upload-layout">
+        <form class="card form-card upload-form" action="#upload">
+          <label class="dropzone">
+            <input type="file" accept=".pdf,.epub,.doc,.docx">
+            <span class="drop-icon">⬆</span>
+            <strong>Click to choose a file</strong>
+            <small>PDF, EPUB or Word · up to 50 MB</small>
+          </label>
+
+          <div class="form-row">
+            <label>Title<input type="text" placeholder="Title of the book or paper" required></label>
+            <label>Author<input type="text" placeholder="Author name" required></label>
+          </div>
+
+          <div class="form-row">
+            <label>Category
+              <select>
+                <option>Fiction</option>
+                <option>Science</option>
+                <option>History</option>
+                <option>Technology</option>
+                <option>Research paper</option>
+              </select>
+            </label>
+            <label>University (optional)<input type="text" placeholder="Your university"></label>
+          </div>
+
+          <label>Description<textarea rows="4" placeholder="A short summary of the work..."></textarea></label>
+
+          <label class="check"><input type="checkbox" required> I own the rights to this work or it is in the public domain.</label>
+
+          <button type="submit" class="btn btn-full">Upload to My Library</button>
+        </form>
+
+        <aside class="upload-side">
+          <div class="card">
+            <h3>Before you upload</h3>
+            <ul class="rules">
+              <li>Only upload work you wrote or that is in the public domain.</li>
+              <li>Add a clear title and the real author name.</li>
+              <li>Our librarians review every file before it is published.</li>
+            </ul>
+          </div>
+          <div class="card formats">
+            <h3>Accepted formats</h3>
+            <div class="chips"><span>PDF</span><span>EPUB</span><span>DOC</span><span>DOCX</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    
+    <section class="page about" id="about">
+      <div class="banner city-banner">
+        <div class="banner-text">
+          <span class="eyebrow">About us</span>
+          <h2>We are building a city of books</h2>
+          <p>My Library started as a university project with one goal: make great books free and easy to read for everyone, everywhere.</p>
+        </div>
+      </div>
+
+      <div class="about-story">
+        <div class="reveal-i" style="--i:0">
+          <h3>Our mission</h3>
+          <p>Many students do not have reliable internet or money for expensive books. We collected classic works that belong to everyone and made them readable offline, on any device, for free.</p>
+        </div>
+        <div class="reveal-i" style="--i:1">
+          <h3>Our vision</h3>
+          <p>A library where readers, students and scholars do not just read, but meet, discuss ideas and share their own research with the world.</p>
+        </div>
+      </div>
+
+      <div class="values">
+        <div class="value" style="--i:0"><span>🌍</span><h4>Open to all</h4><p>Free knowledge with no paywalls.</p></div>
+        <div class="value" style="--i:1"><span>📴</span><h4>Offline first</h4><p>Reading should not depend on Wi-Fi.</p></div>
+        <div class="value" style="--i:2"><span>🤝</span><h4>Community</h4><p>Readers and scholars learning together.</p></div>
+      </div>
+
+      <div class="page-head team-head">
+        <span class="eyebrow">The team</span>
+        <h2>Meet the people behind My Library</h2>
+      </div>
+
+      <div class="team">
+        <div class="member" style="--i:0">
+          <div class="member-photo a1">MQ</div>
+          <h3>Mustafe Qaasim Mohamed</h3>
+          <p class="role">Co-founder · Developer</p>
+          <span class="student-id">Student ID 15382</span>
+        </div>
+        <div class="member" style="--i:1">
+          <div class="member-photo a2">FK</div>
+          <h3>Farhan Khadar Osman</h3>
+          <p class="role">Co-founder · Developer</p>
+          <span class="student-id">Student ID 15379</span>
+        </div>
+        <div class="member" style="--i:2">
+          <div class="member-photo a3">NM</div>
+          <h3>Nouradin Mohamed Osman</h3>
+          <p class="role">Co-founder · Developer</p>
+          <span class="student-id">Student ID 15381</span>
+        </div>
+        <div class="member" style="--i:3">
+          <div class="member-photo a4">SM</div>
+          <h3>Sakariye Mohamed Alli</h3>
+          <p class="role">Co-founder · Developer</p>
+          <span class="student-id">Student ID 15313</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="site-footer" id="contact">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo"><span class="mark">M</span>My<span>Library</span></a>
+        <p>Free classic books for readers and scholars, online and offline.</p>
+      </div>
+      <div>
+        <h4>Library</h4>
+        <a href="#books">All books</a>
+        <a href="#categories">Categories</a>
+        <a href="#upload">Upload</a>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <a href="#discussion">Discussion room</a>
+        <a href="#university">Universities</a>
+        <a href="#about">About us</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>support@mylibrary.com</p>
+        <p>Open online 24/7</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 My Library. Books from Project Gutenberg are in the public domain.</p>
+      <p>Built by Mustafe, Farhan, Nouradin &amp; Sakariye.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
